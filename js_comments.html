@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Single Line Comment</h1>
+<h1 id="myH"></h1>
+<p id="myP"></p>
+<script>
+// Change heading:
+document.getElementById("myH").innerHTML = "JavaScript Comments";
+// Change paragraph:
+document.getElementById("myP").innerHTML = "My first paragraph.";
+</script>
+
+
+<h2>JavaScript Comments 1</h2>
+<p id="demo"></p>
+<script>
+let x = 5;      // Declare x, give it the value of 5
+let y = x + 2;  // Declare y, give it the value of x + 2 
+// Write y to demo:
+document.getElementById("demo").innerHTML = y;
+</script>
+
+<h1>Multi-line Comment</h1>
+<h1 id="myHa"></h1>
+<p id="myPa"></p>
+<script>
+/*
+The code below will change
+the heading with id = "myH"
+and the paragraph with id = "myP"
+*/
+document.getElementById("myHa").innerHTML = "JavaScript Comments";
+document.getElementById("myPa").innerHTML = "My first paragraph.";
+</script>
+
+
+<h1>Using comments to prevent execution</h1>
+<h2>JavaScript Comments 2</h2>
+<h1 id="myHb"></h1>
+<p id="myPb"></p>
+<script>
+//document.getElementById("myH").innerHTML = "My First Page";
+document.getElementById("myPb").innerHTML = "My first paragraph.";
+</script>
+<p>The line starting with // is not executed.</p>
+
+
+
+<h2>JavaScript Comments 3</h2>
+<h1 id="myHc"></h1>
+<p id="myPc"></p>
+<script>
+/*
+document.getElementById("myH").innerHTML = "Welcome to my Homepage";
+document.getElementById("myP").innerHTML = "This is my first paragraph.";
+*/
+document.getElementById("myPc").innerHTML = "The comment-block is not executed.";
+</script>
+
+
+</body>
+</html>
